@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Examen Django</title>
+  <link rel="stylesheet" href="{ 'styles.css' %}">
+</head>
+<body>
+  <header><h1>Examen UD1</h1></header>
+  <nav>
+    <a href="/">Inicio</a> |
+    <a href="/inscripcion/">Inscripción</a> |
+    <a href="/resumen/">Resumen</a> |
+    <a href="/herramientas/">Herramientas</a>
+  </nav>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{% extends 'layout.html' %}
+{% block content %}
+  <h2>Formulario de inscripción</h2>
+  {% if not enviado %}
+    <p>Por favor, completa el formulario de inscripción.</p>
+  {% else %}
+    <p>Alumno {{ alumno }} inscrito en {{ asignatura }}. Confirmación enviada a {{ email }}.</p>
+  {% endif %}
+  <form method="post">
+    {% csrf_token %}
+    <input type="text" name="alumno" placeholder="Alumno"><br>
+    <input type="text" name="asignatura" placeholder="Asignatura"><br>
+    <input type="email" name="email" placeholder="Email"><br>
+    <button type="submit">Inscribirse</button>
+  </form>
+{% endblock %}

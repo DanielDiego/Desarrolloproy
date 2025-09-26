@@ -1,0 +1,1 @@
+pues en cuanto a la funcionalidad que tendria crear una segunda app seria la claridad del codigo ya que se podria separar mucho mas facil, ádemas de que la lecura de este mismo seria mas facil
