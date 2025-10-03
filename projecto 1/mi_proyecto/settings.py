@@ -23,9 +23,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-&ckfv)qq8e+24jfv9gtx1o7qv&1!g2br39dzz&ss#9zymha$nu'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['midominio.ionos.es','217.154.181.29']
 
 
 # Application definition
@@ -116,11 +116,14 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/5.2/howto/static-files/
 
 STATIC_URL = '/static/'
-
+STATIC_ROOT = '/var/www/Desarrolloproy/static'
+MEDIA_URL = '/media/'
+MEDIA_ROOT ='/var/www/Desarrolloproy/media'
 # Default primary key field type
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 STATICFILES_DIRS = [BASE_DIR / 'static']
 #STATICFILES not found created by me 16-09-25
+
 
